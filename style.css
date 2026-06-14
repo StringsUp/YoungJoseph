@@ -1,0 +1,194 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#f8f8f8;
+color:#333;
+}
+
+header{
+height:100vh;
+background:url('images/background.jpg');
+background-size:cover;
+background-position:center;
+position:relative;
+}
+
+.overlay{
+background:rgba(0,0,0,.6);
+height:100%;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+color:white;
+}
+
+.logo{
+width:150px;
+margin-bottom:20px;
+}
+
+h1{
+font-size:3rem;
+}
+
+.slogan{
+font-size:1.3rem;
+margin:15px 0;
+}
+
+.btn{
+padding:15px 30px;
+background:#b22222;
+color:white;
+text-decoration:none;
+border-radius:30px;
+}
+
+section{
+padding:80px 10%;
+}
+
+.biography{
+display:flex;
+gap:40px;
+align-items:center;
+background:white;
+}
+
+.bio-image img{
+width:350px;
+border-radius:20px;
+}
+
+.staff{
+background:#f2f2f2;
+text-align:center;
+}
+
+.staff-container{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+margin-top:40px;
+}
+
+.staff-card{
+background:white;
+padding:20px;
+border-radius:15px;
+box-shadow:0 0 10px rgba(0,0,0,.1);
+}
+
+.staff-card img{
+width:100%;
+height:250px;
+object-fit:cover;
+border-radius:10px;
+}
+
+.gallery {
+    background: white;
+    text-align: center;
+    padding: 80px 10%;
+}
+
+.slider {
+    max-width: 1000px;
+    height: 550px;
+    margin: auto;
+    position: relative;
+    overflow: hidden;
+    border-radius: 15px;
+}
+
+.slider {
+    width: 100%;
+    height: 550px;
+    overflow: hidden;
+    position: relative;
+}
+
+.slides video {
+    width: 100%;
+    height: 550px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.fade {
+    animation: fadeEffect 3s;
+}
+
+@keyframes fadeEffect {
+    from {
+        opacity: .4;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+.booking{
+background:#f5f5f5;
+text-align:center;
+}
+
+form{
+max-width:700px;
+margin:auto;
+display:flex;
+flex-direction:column;
+gap:15px;
+}
+
+input,textarea{
+padding:15px;
+border:1px solid #ccc;
+border-radius:8px;
+}
+
+button{
+padding:15px;
+background:#b22222;
+color:white;
+border:none;
+cursor:pointer;
+border-radius:8px;
+}
+
+.contact{
+background:#111;
+color:white;
+text-align:center;
+}
+
+footer{
+background:black;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+@media(max-width:768px){
+
+.biography{
+flex-direction:column;
+}
+
+.bio-image img{
+width:100%;
+}
+
+h1{
+font-size:2rem;
+}
+
+}
+
